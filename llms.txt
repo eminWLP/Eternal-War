@@ -1,0 +1,39 @@
+# Eternal-War
+
+> Deterministic, headless C# (.NET 10) grand-strategy simulation core with a thin Godot 4.7.1 (.NET) client. Inspired by Hearts of Iron IV mechanics; not affiliated with Paradox Interactive.
+
+## Start here
+
+- [AGENTS.md](AGENTS.md): rules, commands, and task workflow for AI agents
+- [ARCHITECTURE.md](ARCHITECTURE.md): invariants for layers, numbers, determinism, time, commands, snapshots, and data
+- [STATUS.md](STATUS.md): current stage, next task, and blockers
+
+## Plans and decisions (Turkish)
+
+- [docs/PLAN.md](docs/PLAN.md): stages 0 to 6 with exit criteria, scope, and risks
+- [docs/DECISIONS.md](docs/DECISIONS.md): decision log and open questions
+
+## Specifications (Turkish; read one file per task)
+
+- [docs/spec/README.md](docs/spec/README.md): which file covers which system
+- [docs/spec/golden-values.md](docs/spec/golden-values.md): exact expected values for tests
+- [docs/spec/corrections.md](docs/spec/corrections.md): errata and structural changes to the original roadmap
+- [docs/spec/01-core-and-bridge.md](docs/spec/01-core-and-bridge.md): core, command queue, snapshots, contracts
+- [docs/spec/02-numeric-foundation.md](docs/spec/02-numeric-foundation.md): fixed-point, FixedMath, source status
+- [docs/spec/03-focus-tech-dag.md](docs/spec/03-focus-tech-dag.md): focus and technology DAG
+- [docs/spec/04-diplomacy-peace.md](docs/spec/04-diplomacy-peace.md): war participation, peace conference, world tension
+- [docs/spec/05-air-naval.md](docs/spec/05-air-naval.md): air and naval operations
+- [docs/spec/06-division-logistics.md](docs/spec/06-division-logistics.md): divisions, logistics, command chain
+- [docs/spec/07-canonical-table.md](docs/spec/07-canonical-table.md): canonical formula table
+- [docs/spec/08-ui-verification.md](docs/spec/08-ui-verification.md): visual verification (deferred)
+- [docs/spec/09-harness-testing.md](docs/spec/09-harness-testing.md): harness, replay, and CGC rules
+
+## Project files
+
+- [src/EternalWar.Core/AGENTS.md](src/EternalWar.Core/AGENTS.md): Core rules
+- [src/EternalWar.Client/AGENTS.md](src/EternalWar.Client/AGENTS.md): client rules
+
+## Optional
+
+- [docs/archive/roadmap-4.1-4.5-templates.md](docs/archive/roadmap-4.1-4.5-templates.md): superseded harness templates
+- [docs/archive/roadmap-5-checklist.md](docs/archive/roadmap-5-checklist.md): superseded checklist

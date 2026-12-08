@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  guards:
+    name: Guards (determinism, golden values)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Determinism and boundary guard
+        run: python3 tools/determinism_guard.py
+      - name: Golden values (specification oracle)
+        run: python3 tools/check_golden.py
+
+  test:
+    name: dotnet test (${{ matrix.os }})
+    needs: guards
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - name: Restore
+        if: hashFiles('**/*.sln') != ''
+        run: dotnet restore
+      - name: Test
+        if: hashFiles('**/*.sln') != ''
+        run: dotnet test --no-restore --configuration Release
