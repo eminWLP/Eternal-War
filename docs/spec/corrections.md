@@ -1,6 +1,6 @@
 # Düzeltmeler ve yapısal değişiklikler
 
-Orijinal dosya: `Oyunu Teknik Yol Haritası.md` (706 satır). Bu tablo, orijinal metinden yapılan her değişikliği ve gerekçesini kaydeder. Spesifikasyon dosyalarındaki E ve S işaretleri buraya işaret eder.
+Orijinal dosyanın değiştirilmemiş tam metni `docs/archive/roadmap-original.md` içinde (706 satır). Bu tablo, orijinal metinden yapılan her değişikliği ve gerekçesini kaydeder. Spesifikasyon dosyalarındaki E ve S işaretleri buraya işaret eder.
 
 ## İçerik düzeltmeleri
 

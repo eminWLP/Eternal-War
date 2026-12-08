@@ -43,7 +43,7 @@ Her aşamanın bitiş kriteri, "testler yeşil" koşulunun üstüne eklenir.
   1. Lisans kararı (D-014) ve LICENSE dosyası.
   2. `global.json`, `Directory.Build.props`, `.gitignore`, `.github/workflows/ci.yml` (bu revizyonda hazır).
   3. Çözüm: `src/EternalWar.Contracts`, `src/EternalWar.Core`, `tests/EternalWar.Core.Tests`. Client bu aşamada yok.
-  4. `docs/spec/golden-values.md` içindeki her değer için bir xUnit testi.
+  4. Smoke testi: Core ve Contracts derlenir, en az bir xUnit testi çalışır. Altın değer testleri Aşama 1'den itibaren, her değerin kendi aşamasında yazılır (bkz. `golden-values.md`, Aşama sütunu).
   5. CI: guard, golden check ve testler; Linux ve Windows.
 - Bitiş kriteri: `dotnet test`, `tools/determinism_guard.py` ve `tools/check_golden.py` hem yerelde hem CI'da yeşil.
 - Boyut: küçük.
@@ -52,8 +52,8 @@ Her aşamanın bitiş kriteri, "testler yeşil" koşulunun üstüne eklenir.
 
 - Hedef: Simülasyonun kalbi kanıtlanır. Henüz oyun kuralı yok.
 - İşler:
-  1. FixedMath (Int128 ara değerler, sıfıra doğru kesme).
-  2. SplitMix64 + xoshiro256** ve alt sistem akışları (ARCHITECTURE §3).
+  1. FixedMath (Int128 ara değerler, sıfıra doğru kesme). Testler: G01–G04.
+  2. SplitMix64 + xoshiro256** ve alt sistem akışları (ARCHITECTURE §3). Testler: G15–G17.
   3. Komut kuyruğu ve sıralama (TickIndex, IssuerCountryId, SequenceNumber).
   4. Saatlik tick döngüsü ve SimulationSchedule.
   5. Test için sahte bir alt sistem: her tick rastgele sayı çeker ve bir sayaç günceller. Replay testlerinin anlamlı olması için gerekir.
@@ -82,7 +82,7 @@ Her aşamanın bitiş kriteri, "testler yeşil" koşulunun üstüne eklenir.
 - Kapsam (D-019 ile kesinleşir):
   - 3 ülke, 25 eyalet ve komşuluk grafı.
   - Savaş ilanı ve basit kara muharebesi.
-  - Savaş Katılımı (WP) ve kör teklifli barış konferansı (`04-diplomacy-peace.md`). Çekişmesiz çarpan için D-016 gerekir.
+  - Savaş Katılımı (WP) ve kör teklifli barış konferansı (`04-diplomacy-peace.md`). Çekişmesiz çarpan için D-016 gerekir. Testler: G05–G11.
   - Hava ve deniz yok.
 - İstemci:
   - Tek bir Godot sahnesi. Harita tek bir ImageTexture olarak yerinde güncellenir.
@@ -110,6 +110,7 @@ Her aşamanın bitiş kriteri, "testler yeşil" koşulunun üstüne eklenir.
 - Hava: tespit, engelleme, eskort ve yakın hava desteği (CAS). Kaynak: `05-air-naval.md`.
 - Deniz: dört muharebe hattı, perdeleme, isabet profili, hasar (E01 düzeltmesiyle) ve konvoy baskını.
 - Sıra: önce hava, sonra deniz. Deniz en büyük ve en riskli alt sistemdir.
+- Testler: G06–G07 (CAS), G12–G14 (isabet ve hasar).
 - Bitiş kriteri: Her biri ayrı bir senaryoda doğrulanır ve replay tutarlıdır.
 - Boyut: büyük.
 

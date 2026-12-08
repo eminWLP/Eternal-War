@@ -13,7 +13,7 @@ Last updated: 2026-12-08
 - [ ] LICENSE added after decision D-014
 - [ ] `EternalWar.sln` with `src/EternalWar.Contracts`, `src/EternalWar.Core`, `tests/EternalWar.Core.Tests`
 - [ ] Core targets net10.0, Nullable enabled, warnings as errors
-- [ ] Every entry of docs/spec/golden-values.md is reproduced by an xUnit test
+- [ ] Smoke test: Core and Contracts build, and at least one xUnit test passes (golden tests start in Stage 1)
 - [ ] CI green on ubuntu-latest and windows-latest
 - [ ] `python3 tools/determinism_guard.py` passes
 - [ ] `python3 tools/check_golden.py` passes

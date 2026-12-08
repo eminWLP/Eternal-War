@@ -1,6 +1,6 @@
 # Spesifikasyon dizini
 
-Bu dizin, orijinal `Oyunu Teknik Yol Haritası.md` dosyasının bölünmüş ve düzeltilmiş hâlidir. Her dosyanın başlığında kaynak bölümü yazılıdır. Her görev için yalnızca bir dosya okuyun.
+Bu dizin, orijinal `Oyunu Teknik Yol Haritası.md` dosyasının bölünmüş ve düzeltilmiş hâlidir. Orijinalin tam metni `../archive/roadmap-original.md` içindedir. Her dosyanın başlığında kaynak bölümü yazılıdır. Her görev için yalnızca bir dosya okuyun.
 
 | Dosya | Kapsam | Aşama | Durum |
 |---|---|---|---|
