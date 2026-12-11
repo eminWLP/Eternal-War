@@ -2,7 +2,7 @@
 
 Eternal-War; deterministik ve başsız (headless) bir C# (.NET 10) strateji simülasyon çekirdeği ile Godot 4.7.1 (.NET) istemcisinden oluşan, Hearts of Iron IV mekaniklerinden ilham alan bir büyük strateji oyunu projesidir.
 
-> **Durum:** Aşama 0 iskeleti ve FixedMath (G01–G04, G12–G13) eklendi. Lisans hâlâ açık (D-014). Sıradaki iş: deterministik rastgele sayı akışları (bkz. `STATUS.md`).
+> **Durum:** Aşama 0, FixedMath ve deterministik rastgele sayı akışları kodda. Lisans hâlâ açık (D-014). Sıradaki iş: komut kuyruğu (bkz. `STATUS.md`).
 
 Bu proje Paradox Interactive veya Hearts of Iron IV ile bağlantılı değildir. Oyunun dosyaları, metinleri ve varlıkları bu depoda kullanılmaz.
 

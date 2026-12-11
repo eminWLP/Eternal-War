@@ -4,9 +4,9 @@ Last updated: 2026-12-11
 
 ## Now
 
-- Stage: 1 (deterministic core) started. FixedMath is in.
-- Done: Stage 0 skeleton. FixedMath.Mul, Div, Clamp, and ComputeHitProfileFactor (`docs/spec/02-numeric-foundation.md`).
-- Next task: Stage 1 step 2 — SplitMix64, xoshiro256**, and subsystem streams (ARCHITECTURE §3, golden tests G15–G17).
+- Stage: 1 (deterministic core). FixedMath and the seeded streams are in.
+- Done: Stage 0 skeleton. FixedMath (G01–G04, G12–G13). SplitMix64 and xoshiro256** streams (G15–G17).
+- Next task: Stage 1 step 3 — command queue ordering (TickIndex, IssuerCountryId, SequenceNumber). This touches the public ICommand contract, which is not fully defined in the spec yet.
 
 ## Stage 0 checklist
 
@@ -27,6 +27,7 @@ Last updated: 2026-12-11
 
 ## Log (newest first, one line per entry)
 
+- 2026-12-11: core: SplitMix64 and xoshiro256** streams with golden tests G15–G17.
 - 2026-12-11: core: FixedMath with golden tests G01–G04 and hit-profile tests G12–G13.
 - 2026-12-11: Stage 0 solution skeleton and smoke test added. LICENSE still blocked on D-014.
 - 2026-12-08: Planning revision applied. Spec split into docs/spec/, errata recorded in corrections.md, golden values verified, guards added.
