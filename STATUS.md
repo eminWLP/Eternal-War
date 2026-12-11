@@ -4,9 +4,9 @@ Last updated: 2026-12-11
 
 ## Now
 
-- Stage: 1 (deterministic core). FixedMath and the seeded streams are in.
-- Done: Stage 0 skeleton. FixedMath (G01–G04, G12–G13). SplitMix64 and xoshiro256** streams (G15–G17).
-- Next task: Stage 1 step 3 — command queue ordering (TickIndex, IssuerCountryId, SequenceNumber). This touches the public ICommand contract, which is not fully defined in the spec yet.
+- Stage: 1 (deterministic core) is in. Next is Stage 2 (data and focus DAG).
+- Done: Stage 0 skeleton. FixedMath (G01–G04, G12–G13). Seeded streams (G15–G17). Command queue, hourly tick, counter subsystem, FNV-1a state hash, JSON replay. One game year (8,760 ticks) matches across runs.
+- Next task: Stage 2 — `data/defines.json`, schemas, focus DAG, daily progress every 24 ticks, data hash on replay.
 
 ## Stage 0 checklist
 
@@ -27,6 +27,7 @@ Last updated: 2026-12-11
 
 ## Log (newest first, one line per entry)
 
+- 2026-12-11: core: command queue, hourly tick, FNV-1a hash, and JSON replay. 8,760-tick year matches.
 - 2026-12-11: CI green on ubuntu-latest and windows-latest through the RNG commit.
 - 2026-12-11: core: SplitMix64 and xoshiro256** streams with golden tests G15–G17.
 - 2026-12-11: core: FixedMath with golden tests G01–G04 and hit-profile tests G12–G13.
