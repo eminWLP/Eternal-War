@@ -14,7 +14,7 @@ Last updated: 2026-12-11
 - [x] `EternalWar.sln` with `src/EternalWar.Contracts`, `src/EternalWar.Core`, `tests/EternalWar.Core.Tests`
 - [x] Core targets net10.0, Nullable enabled, warnings as errors
 - [x] Smoke test: Core and Contracts build, and at least one xUnit test passes (golden tests G01–G04 and G12–G13 are in Core.Tests)
-- [ ] CI green on ubuntu-latest and windows-latest
+- [x] CI green on ubuntu-latest and windows-latest
 - [x] `python3 tools/determinism_guard.py` passes
 - [x] `python3 tools/check_golden.py` passes
 
@@ -27,6 +27,7 @@ Last updated: 2026-12-11
 
 ## Log (newest first, one line per entry)
 
+- 2026-12-11: CI green on ubuntu-latest and windows-latest through the RNG commit.
 - 2026-12-11: core: SplitMix64 and xoshiro256** streams with golden tests G15–G17.
 - 2026-12-11: core: FixedMath with golden tests G01–G04 and hit-profile tests G12–G13.
 - 2026-12-11: Stage 0 solution skeleton and smoke test added. LICENSE still blocked on D-014.
