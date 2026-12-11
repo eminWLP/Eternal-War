@@ -4,16 +4,16 @@ Last updated: 2026-12-11
 
 ## Now
 
-- Stage: 0 (Foundation) is implemented locally. CI on this commit still has to go green.
-- Done: `EternalWar.sln` with Contracts, Core, and Core.Tests. Core and Contracts have no NuGet packages. The test project uses xUnit (required by Stage 0): Microsoft.NET.Test.Sdk, xunit, xunit.runner.visualstudio.
-- Next task: confirm CI, then Stage 1 step 1 — FixedMath (`docs/spec/02-numeric-foundation.md`, golden tests G01–G04).
+- Stage: 1 (deterministic core) started. FixedMath is in.
+- Done: Stage 0 skeleton. FixedMath.Mul, Div, Clamp, and ComputeHitProfileFactor (`docs/spec/02-numeric-foundation.md`).
+- Next task: Stage 1 step 2 — SplitMix64, xoshiro256**, and subsystem streams (ARCHITECTURE §3, golden tests G15–G17).
 
 ## Stage 0 checklist
 
 - [ ] LICENSE added after decision D-014
 - [x] `EternalWar.sln` with `src/EternalWar.Contracts`, `src/EternalWar.Core`, `tests/EternalWar.Core.Tests`
 - [x] Core targets net10.0, Nullable enabled, warnings as errors
-- [x] Smoke test: Core and Contracts build, and at least one xUnit test passes (golden tests start in Stage 1)
+- [x] Smoke test: Core and Contracts build, and at least one xUnit test passes (golden tests G01–G04 and G12–G13 are in Core.Tests)
 - [ ] CI green on ubuntu-latest and windows-latest
 - [x] `python3 tools/determinism_guard.py` passes
 - [x] `python3 tools/check_golden.py` passes
@@ -27,5 +27,6 @@ Last updated: 2026-12-11
 
 ## Log (newest first, one line per entry)
 
+- 2026-12-11: core: FixedMath with golden tests G01–G04 and hit-profile tests G12–G13.
 - 2026-12-11: Stage 0 solution skeleton and smoke test added. LICENSE still blocked on D-014.
 - 2026-12-08: Planning revision applied. Spec split into docs/spec/, errata recorded in corrections.md, golden values verified, guards added.
